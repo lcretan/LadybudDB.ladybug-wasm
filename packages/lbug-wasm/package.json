@@ -32,7 +32,7 @@
     "csv"
   ],
   "devDependencies": {
-    "esbuild": "^0.21.5"
+    "esbuild": "^0.28.1"
   },
   "dependencies": {
     "apache-arrow": "^16.1.0"
